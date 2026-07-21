@@ -42,4 +42,4 @@ Ce dépôt me permet de suivre ma progression pendant la première semaine de la
 ## 👨‍💻 Auteur
 
 **Hashisch Damghiziyad**  
-Étudiant à 1337 School
+pooler en 1337 School
